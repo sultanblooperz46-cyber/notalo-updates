@@ -3,7 +3,8 @@
   "versionName": "1.0.1",
   "releasedAt": "Selasa, 29/12/2026",
   "changelog": [
-    "Pembaruan v1.0.1 dan sinkronisasi tampilan versi"
+    "Menampilkan label versi dinamis di Splash Screen, Sidebar, Drawer, dan Tentang Aplikasi",
+    "Penyederhanaan kartu Cek Update dengan sumber rilis GitHub bawaan"
   ],
   "apkUrl": "https://github.com/sultanblooperz46-cyber/notalo-updates/releases/download/v1.0.1/app-release.apk"
 }
