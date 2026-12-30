@@ -1,13 +1,11 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "releasedAt": "Rabu, 30/12/2026",
   "changelog": [
-    "Filter laporan Hari Ini, 7 Hari, Bulan Ini, Rentang Kustom, & Export CSV periode",
-    "Peringkat Top 5 Produk Terlaris lengkap dengan qty terjual, omzet, dan estimasi laba",
-    "Logo Usaha otomatis tercetak di struk (fallback ke logo Notalo jika kosong)",
-    "Diskon persentase (%), Kosongkan Data Uji, & Kunci PIN cepat di Beranda",
-    "Optimasi code splitting & lazy-load pemindai barcode agar buka aplikasi lebih ringan"
+    "Sistem aktivasi lisensi offline per perangkat (1 ID Perangkat = 1 Kode Aktivasi)",
+    "Layar aktivasi dengan tombol salin ID Perangkat, tautan Lynk.id, & kirim ID ke WhatsApp",
+    "Pemulihan backup JSON lintas HP menjaga proteksi lisensi perangkat aktif"
   ],
-  "apkUrl": "https://github.com/sultanblooperz46-cyber/notalo-updates/releases/download/V.1.0.2/app-release.apk"
+  "apkUrl": "https://github.com/sultanblooperz46-cyber/notalo-updates/releases/download/v1.0.3/app-release.apk"
 }
